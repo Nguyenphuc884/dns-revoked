@@ -82,7 +82,7 @@ dns-revoked/
 ## 🌐 Liên hệ & Hỗ trợ
 
 - **Owner:** PHUC ESIGN
-- **Channel:** @phucesign
+- **Channel TELE:** @phucesign
 - **GitHub:** [Nguyenphuc884](https://github.com/Nguyenphuc884)
 
 ---
